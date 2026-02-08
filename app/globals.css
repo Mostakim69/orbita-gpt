@@ -24,3 +24,33 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Background helpers used in components */
+.bg-background-light {
+  background-color: #f6f8fb;
+}
+
+.dark .bg-background-dark,
+.bg-background-dark {
+  background-color: #071127;
+}
+
+.bg-primary {
+  background-color: #0b1220;
+  color: white;
+}
+
+.card-surface {
+  background: white;
+}
+
+/* Material symbols helper */
+.material-symbols-outlined {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+  font-family: "Material Symbols Outlined";
+  speak: none;
+}
